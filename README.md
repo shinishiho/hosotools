@@ -7,10 +7,12 @@ Tổng hợp bộ tool:
 - **Xóa trang**: xóa các trang đã chọn khỏi từng file PDF.
 - **In Word ra PDF**: in file Word ra PDF bằng Microsoft Word.
 - **Nén scan**: nén file scan PDF và đóng gói thành các file zip giới hạn dung lượng.
+- **Chuyển đổi địa chỉ**: chuyển địa chỉ cũ trong file Excel (63 tỉnh, trước 1/7/2025) sang địa chỉ mới hai cấp, và kiểm tra địa chỉ với tọa độ trạm.
+- **Địa chỉ từ tọa độ**: tìm địa chỉ mới của trạm từ tọa độ: phường/xã và tỉnh theo bản đồ hành chính, khu phố/ấp và tên đường theo OpenStreetMap.
 
 Nổi bật:
 
-- Tất cả tính năng đều được xử lí cục bộ.
+- Tất cả tính năng đều được xử lí cục bộ. Kết nối Internet dùng để tải bản đồ.
 - File kết quả luôn được lưu mới: file gốc không bị thay đổi.
 
 ## Tải về và chạy
