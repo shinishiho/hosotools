@@ -12,7 +12,7 @@ Tổng hợp bộ tool:
 
 Nổi bật:
 
-- Tất cả tính năng đều được xử lí cục bộ.
+- Tất cả tính năng đều được xử lí cục bộ. Kết nối Internet dùng để tải bản đồ.
 - File kết quả luôn được lưu mới: file gốc không bị thay đổi.
 
 ## Tải về và chạy
