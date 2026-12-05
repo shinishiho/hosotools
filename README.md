@@ -2,23 +2,34 @@
 
 Tổng hợp bộ tool:
 
-- **Chèn CAD**: đặt từng trang PDF bản vẽ CAD (in từ AutoCAD) vào ba khung hình trên sheet bản vẽ của file TSSR.
-- **Lọc file**: lọc file theo danh sách mã.
-- **Xóa trang**: xóa các trang đã chọn khỏi từng file PDF.
-- **In Word ra PDF**: in file Word ra PDF bằng Microsoft Word.
-- **Nén scan**: nén file scan PDF và đóng gói thành các file zip giới hạn dung lượng.
-- **Chuyển đổi địa chỉ**: chuyển địa chỉ cũ trong file Excel (63 tỉnh, trước 1/7/2025) sang địa chỉ mới hai cấp, và kiểm tra địa chỉ với tọa độ trạm.
-- **Địa chỉ từ tọa độ**: tìm địa chỉ mới của trạm từ tọa độ: phường/xã và tỉnh theo bản đồ hành chính, khu phố/ấp và tên đường theo OpenStreetMap.
+1. **Chèn CAD**: đặt từng trang PDF bản vẽ CAD (in từ AutoCAD) vào ba khung hình trên sheet bản vẽ của file TSSR.
+2. **Lọc file**: lọc file theo danh sách mã.
+3. **Xóa trang**: xóa các trang đã chọn khỏi từng file PDF.
+4. **In Word ra PDF**: in file Word ra PDF bằng Microsoft Word.
+5. **Nén scan**: nén file scan PDF và đóng gói thành các file zip giới hạn dung lượng.
+6. **Chuyển đổi địa chỉ**: chuyển địa chỉ cũ (trước 1/7/2025) sang địa chỉ mới.
+7. **Địa chỉ từ tọa độ**: tìm địa chỉ mới từ tọa độ.
 
 Nổi bật:
 
-- Tất cả tính năng đều được xử lí cục bộ. Kết nối Internet dùng để tải bản đồ.
-- File kết quả luôn được lưu mới: file gốc không bị thay đổi.
+- App chạy offline (chỉ cần mạng khi cập nhật hoặc mở bản đồ).
+- App tự cập nhật khi có bản mới.
 
-## Tải về và chạy
+## Sử dụng
 
-1. Tải **[HoSoTools.zip](https://github.com/shinishiho/hosotools/releases/latest/download/HoSoTools.zip)** (bản mới nhất).
-2. Giải nén cả thư mục `HoSoTools` ra máy, ví dụ `D:\HoSoTools`.
-3. Chạy `HoSoTools.exe`.
+1. Tải **[HoSoTools.zip](https://github.com/shinishiho/hosotools/releases/latest/download/HoSoTools.zip)**.
+2. Giải nén cả thư mục `HoSoTools`.
+3. Chạy `HoSoTools.exe`. (Nếu có pop-up **Windows protected your PC**: bấm **More info** → **Run anyway**).
 
-Yêu cầu: Windows 10 hoặc 11 (64-bit). **In Word ra PDF** cần Microsoft Word.
+Yêu cầu:
+
+- Windows 10 hoặc 11 (64-bit).
+- Tool **In Word ra PDF** cần Microsoft Word.
+- 2 tool địa chỉ cần Internet để mở bản đồ.
+
+## Giấy phép
+
+- Hồ Sơ Tools sử dụng phần mềm và dữ liệu của bên thứ ba (bao gồm dữ liệu © OpenStreetMap contributors).
+- Danh sách và giấy phép: `app\THIRD-PARTY\THIRD-PARTY.txt`.
+- Mã nguồn của các phần mềm GPL, LGPL và MPL: `third-party-sources.tar`
+- Hãy sử dụng app sau khi đã đọc và đồng ý với các điều khoản trong `app\THIRD-PARTY\TERMS.txt`.
