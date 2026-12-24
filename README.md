@@ -4,11 +4,13 @@ Tổng hợp bộ tool:
 
 1. **Chèn CAD**: đặt từng trang PDF bản vẽ CAD (in từ AutoCAD) vào ba khung hình trên sheet bản vẽ của file TSSR.
 2. **Lọc file**: lọc file theo danh sách mã.
-3. **Xóa trang**: xóa các trang đã chọn khỏi từng file PDF.
-4. **In Word ra PDF**: in file Word ra PDF bằng Microsoft Word.
-5. **Nén scan**: nén file scan PDF và đóng gói thành các file zip giới hạn dung lượng.
-6. **Chuyển đổi địa chỉ**: chuyển địa chỉ cũ (trước 1/7/2025) sang địa chỉ mới.
-7. **Địa chỉ từ tọa độ**: tìm địa chỉ mới từ tọa độ.
+3. **Xếp file**: xếp file vào thư mục theo các cột trong file Excel.
+4. **Xóa trang**: xóa các trang đã chọn khỏi từng file PDF.
+5. **In Word ra PDF**: in file Word ra PDF bằng Microsoft Word.
+6. **Nén scan**: nén file scan PDF và đóng gói thành các file zip giới hạn dung lượng.
+7. **Chuyển đổi địa chỉ**: chuyển địa chỉ cũ (trước 1/7/2025) sang địa chỉ mới.
+8. **Địa chỉ từ tọa độ**: tìm địa chỉ mới từ tọa độ.
+9. **Tách địa chỉ**: tách địa chỉ đầy đủ trong file Excel thành số nhà và đường, phường/xã, quận/huyện và tỉnh/thành.
 
 Nổi bật:
 
